@@ -1,0 +1,18 @@
+# Dependências e builds
+node_modules/
+cuidabem-desktop/node_modules/
+cuidabem-desktop/dist/
+cuidabem-desktop/app/
+
+# Artefatos gerados
+cuidabem-novo/index.html
+
+# Releases e legado ficam apenas localmente
+dist/
+legacy/
+
+# Logs e arquivos de sistema
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

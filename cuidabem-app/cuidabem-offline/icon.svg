@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="CuidaBem">
+  <rect width="512" height="512" rx="112" fill="#1F6E7A"/>
+  <path d="M256 388 112 258c-52-49-52-130 0-178 45-42 112-38 152 6l-8 8c40-44 107-48 152-6 52 48 52 129 0 178L256 388Z" fill="#FFFFFF"/>
+  <path d="M232 204h48v40h40v48h-40v40h-48v-40h-40v-48h40z" fill="#1F6E7A"/>
+</svg>

@@ -1,0 +1,7 @@
+                 Como instalar o Aplicativo CuidaBem
+      
+Primeiro descompacte em uma pasta ou local desejado
+
+Depois abra a pasta ( dist ) ache o aplicativo CuidaBem Setup 1.0.0 exe. e instale
+ 
+Se o Windows pedir permissão confirme a execução.

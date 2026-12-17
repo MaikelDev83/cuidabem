@@ -1,0 +1,20 @@
+{
+  "name": "CuidaBem — Gestão Clínica Domiciliar",
+  "short_name": "CuidaBem",
+  "description": "Registro de cuidados domiciliares com dados salvos apenas no dispositivo.",
+  "start_url": "./cuidabem_gest_o_de_cuidadores_domiciliares.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F4F7F8",
+  "theme_color": "#1F6E7A",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "./cuidabem-offline/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
